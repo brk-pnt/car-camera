@@ -1,0 +1,3 @@
+[submodule "car-camera-cam"]
+	path = car-camera-cam
+	url = git@github.com-brk-pnt:brk-pnt/car-camera-cam.git
